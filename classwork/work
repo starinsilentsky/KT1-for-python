@@ -1,0 +1,19 @@
+#t1
+def get_status(numb):
+    if numb > 0 and numb % 2 == 0:
+        return "число является положительным четным."
+    elif numb < 0 :
+        return "число является отрицательным."
+    elif numb == 0 :
+        return "число равно нулю."
+    else:
+        return "Число является положительным нечетным."
+    
+#t2
+def get_voweld_count(text):
+    vowels = 'аеёиоуыэюя'
+    count = 0
+    for char in text.lower():
+        if char in vowels:
+            count += 1
+    return f'Количество гласных букв:{count}'
