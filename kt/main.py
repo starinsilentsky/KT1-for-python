@@ -16,12 +16,6 @@ print(count_capital_letters("Hello WorlD"))
 
 #task3
 
-def decode_string(text: str)-> str :   
-    text_low = text.lower()
-    answer = []
-    for i in range(len(text_low)):
-        char = text_low[i]
-
 #task4
 
 def  get_odd_count(text: str) -> int :
